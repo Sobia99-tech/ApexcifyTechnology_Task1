@@ -1,0 +1,90 @@
+/* --- Background and Container --- */
+body {
+    background-color: #0d0d0d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.calculator {
+    background-color: #1a1a1a;
+    padding: 25px;
+    border-radius: 25px;
+    width: 330px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.display {
+    color: white;
+    font-size: 3rem;
+    text-align: right;
+    padding: 20px;
+    margin-bottom: 20px;
+    min-height: 70px;
+    background-color: #262626;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* --- Base Key Styling --- */
+.key {
+    border: none;
+    border-radius: 15px;
+    height: 65px;
+    font-size: 1.4rem;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); /* Smooth animation */
+}
+
+/* --- Hover Effects[cite: 2] --- */
+.key:hover {
+    transform: translateY(-4px) scale(1.03); /* Button thoda upar aur bada hoga */
+    filter: brightness(1.2); 
+}
+
+/* Specific Color Glowing Hovers */
+.btn-orange:hover {
+    box-shadow: 0 0 15px rgba(255, 159, 10, 0.6); /* Orange Glow */
+}
+
+.btn-red:hover {
+    box-shadow: 0 0 15px rgba(255, 59, 48, 0.6); /* Red Glow */
+}
+
+.btn-green:hover {
+    box-shadow: 0 0 20px rgba(52, 199, 89, 0.7); /* Green Glow */
+}
+
+.btn-dark:hover {
+    background-color: #444444;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Click Effect */
+.key:active {
+    transform: translateY(1px) scale(0.98); /* Press hone ka feel[cite: 2] */
+}
+
+/* --- Button Colors --- */
+.btn-dark { background-color: #333333; }
+.btn-orange { background-color: #ff9f0a; } 
+.btn-red { background-color: #ff3b30; }
+.btn-green { background-color: #34c759; }
+
+/* --- Layout Adjustments[cite: 3] --- */
+.wide-zero {
+    grid-column: span 2;
+}
+.wide-equal {
+    grid-column: span 2;
+}
